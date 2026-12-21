@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1140 660" font-family="Arial, Helvetica, sans-serif">
+<rect width="1140" height="660" fill="#111826"/>
+<line x1="590" y1="164" x2="170" y2="151" stroke="#98A2B3" stroke-width="2" opacity=".55"/>
+<line x1="380" y1="497" x2="170" y2="151" stroke="#98A2B3" stroke-width="2" opacity=".55"/>
+<line x1="380" y1="497" x2="590" y2="164" stroke="#98A2B3" stroke-width="2" opacity=".55"/>
+<line x1="830" y1="491" x2="380" y2="497" stroke="#98A2B3" stroke-width="2" opacity=".55"/>
+<line x1="830" y1="491" x2="590" y2="164" stroke="#98A2B3" stroke-width="2" opacity=".55"/>
+<rect x="60" y="60" width="220" height="182" rx="8" fill="#0a0f17" stroke="#243044" stroke-width="2"/>
+<path d="M60 100 H280" stroke="#243044" stroke-width="2"/>
+<text x="74" y="86" fill="#ECE5D8" font-size="17" font-weight="bold">Clienti</text>
+<text x="266" y="120" fill="#FF6A3D" font-size="12" text-anchor="end">PK</text>
+<text x="74" y="120" fill="#ECE5D8" font-size="14">ID</text>
+<text x="74" y="146" fill="#98A2B3" font-size="14">ragione_sociale</text>
+<text x="74" y="172" fill="#98A2B3" font-size="14">partita_iva</text>
+<text x="74" y="198" fill="#98A2B3" font-size="14">città, email</text>
+<text x="74" y="224" fill="#98A2B3" font-size="14">attivo</text>
+<rect x="480" y="60" width="220" height="208" rx="8" fill="#0a0f17" stroke="#243044" stroke-width="2"/>
+<path d="M480 100 H700" stroke="#243044" stroke-width="2"/>
+<text x="494" y="86" fill="#ECE5D8" font-size="17" font-weight="bold">Utenti</text>
+<text x="686" y="120" fill="#FF6A3D" font-size="12" text-anchor="end">PK</text>
+<text x="494" y="120" fill="#ECE5D8" font-size="14">ID</text>
+<text x="686" y="146" fill="#3EC6E0" font-size="12" text-anchor="end">FK</text>
+<text x="494" y="146" fill="#ECE5D8" font-size="14">cliente_id</text>
+<text x="494" y="172" fill="#98A2B3" font-size="14">nome, cognome</text>
+<text x="494" y="198" fill="#98A2B3" font-size="14">email</text>
+<text x="494" y="224" fill="#98A2B3" font-size="14">password_hash</text>
+<text x="494" y="250" fill="#98A2B3" font-size="14">ruolo</text>
+<rect x="270" y="380" width="220" height="234" rx="8" fill="#0a0f17" stroke="#243044" stroke-width="2"/>
+<path d="M270 420 H490" stroke="#243044" stroke-width="2"/>
+<text x="284" y="406" fill="#ECE5D8" font-size="17" font-weight="bold">Ticket</text>
+<text x="476" y="440" fill="#FF6A3D" font-size="12" text-anchor="end">PK</text>
+<text x="284" y="440" fill="#ECE5D8" font-size="14">ID</text>
+<text x="476" y="466" fill="#3EC6E0" font-size="12" text-anchor="end">FK</text>
+<text x="284" y="466" fill="#ECE5D8" font-size="14">cliente_id</text>
+<text x="476" y="492" fill="#3EC6E0" font-size="12" text-anchor="end">FK</text>
+<text x="284" y="492" fill="#ECE5D8" font-size="14">creato_da_utente_id</text>
+<text x="476" y="518" fill="#3EC6E0" font-size="12" text-anchor="end">FK</text>
+<text x="284" y="518" fill="#ECE5D8" font-size="14">tecnico_assegnato_id</text>
+<text x="284" y="544" fill="#98A2B3" font-size="14">oggetto</text>
+<text x="284" y="570" fill="#98A2B3" font-size="14">priorita, stato</text>
+<text x="284" y="596" fill="#98A2B3" font-size="14">date di avanzamento</text>
+<rect x="720" y="400" width="220" height="182" rx="8" fill="#0a0f17" stroke="#243044" stroke-width="2"/>
+<path d="M720 440 H940" stroke="#243044" stroke-width="2"/>
+<text x="734" y="426" fill="#ECE5D8" font-size="17" font-weight="bold">MessaggiTicket</text>
+<text x="926" y="460" fill="#FF6A3D" font-size="12" text-anchor="end">PK</text>
+<text x="734" y="460" fill="#ECE5D8" font-size="14">ID</text>
+<text x="926" y="486" fill="#3EC6E0" font-size="12" text-anchor="end">FK</text>
+<text x="734" y="486" fill="#ECE5D8" font-size="14">ticket_id</text>
+<text x="926" y="512" fill="#3EC6E0" font-size="12" text-anchor="end">FK</text>
+<text x="734" y="512" fill="#ECE5D8" font-size="14">utente_id</text>
+<text x="734" y="538" fill="#98A2B3" font-size="14">testo</text>
+<text x="734" y="564" fill="#98A2B3" font-size="14">data_ora</text>
+<rect x="860" y="90" width="220" height="130" rx="8" fill="#0a0f17" stroke="#243044" stroke-width="2"/>
+<path d="M860 130 H1080" stroke="#243044" stroke-width="2"/>
+<text x="874" y="116" fill="#ECE5D8" font-size="17" font-weight="bold">CategorieTicket</text>
+<text x="1066" y="150" fill="#FF6A3D" font-size="12" text-anchor="end">PK</text>
+<text x="874" y="150" fill="#ECE5D8" font-size="14">ID</text>
+<text x="874" y="176" fill="#98A2B3" font-size="14">descrizione</text>
+<text x="874" y="202" fill="#98A2B3" font-size="14">attiva</text>
+</svg>
